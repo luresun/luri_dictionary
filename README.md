@@ -38,7 +38,7 @@ This guide provides setup instructions for using the Luri dictionary files acros
 | **ë** | `[eː]` | long e | ëvaz / mëtar | `[eːvæz]` / `[meːtæɾ]` |
 | **ü** | `[ʉ]` | centralized/fronted u | Büaz | `[bʉæz]` |
 | **ö** | `[oː]` | long o | göt | `[goːt]` |
-| **î** | `[ʔiː]` | long i | pîr | `[esɾɒːʔiːl]` |
+| **î** | `[ʔiː]` | long i | Esrâîl | `[esɾɒːʔiːl]` |
 
 ### Consonants Mapping
 
