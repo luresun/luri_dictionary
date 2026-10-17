@@ -31,14 +31,14 @@ This guide provides setup instructions for using the Luri dictionary files acros
 | **â** | `[ɑ]` | full | matâ | `[mætɑ]` |
 | **e** | `[e]` | full | Ebrahim | `[ebɾɑhiːm]` |
 | **ê** | `[ə]` | reduced (schwa) | bêřam | `[bəɾam]` |
-| **i** | `[i]` | full | pił | `[piɫ]` |
+| **i** | `[iː]` | full | pił | `[piːł]` |
 | **o** | `[o]` | full | kor | `[koɾ]` |
 | **u** | `[uː]` | full | Yusof | `[juːsof]` |
 | **ä** | `[æː]` | long a | Yäqub | `[jæːquːb]` |
 | **ë** | `[eː]` | long e | ëvaz / mëtar | `[eːvæz]` / `[meːtæɾ]` |
 | **ü** | `[ʉ]` | centralized/fronted u | Büaz | `[bʉæz]` |
 | **ö** | `[oː]` | long o | göt | `[goːt]` |
-| **î** | `[iː]` | long i | pîr | `[piːɾ]` |
+| **î** | `[ʔiː]` | long i | pîr | `[esɾɒːʔiːl]` |
 
 ### Consonants Mapping
 
