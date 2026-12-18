@@ -21,7 +21,7 @@ This guide provides setup instructions for using the Luri dictionary files acros
 
 ---
 
-## 2. Luri Alphabet to IPA Mapping Guide
+## 2. Luri Alphabet (alefbei Sarvaxöyi) to IPA Mapping Guide
 
 ### Vowels Mapping
 
