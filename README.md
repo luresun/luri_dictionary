@@ -7,7 +7,7 @@ This guide provides setup instructions for using the Luri dictionary files acros
 ## 1. Dictionary Installation Instructions
 
 ### GoldenDict
-1. Copy the `.dsl` file into your local dictionary library directory:
+1. Copy the `.mdx` file into your local dictionary library directory:
    * **Linux/Unix:** `~/.golddict/dictionaries/`
    * **Windows/macOS:** Use your custom designated dictionary folder.
 2. GoldenDict will index the file automatically upon launch. 
