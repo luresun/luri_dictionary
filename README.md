@@ -7,7 +7,7 @@ This guide provides setup instructions for using the Luri dictionary files acros
 ## 1. Dictionary Installation Instructions
 
 ### GoldenDict
-1. Copy the `glossary.dsl` file into your local dictionary library directory:
+1. Copy the `.dsl` file into your local dictionary library directory:
    * **Linux/Unix:** `~/.golddict/dictionaries/`
    * **Windows/macOS:** Use your custom designated dictionary folder.
 2. GoldenDict will index the file automatically upon launch. 
@@ -15,7 +15,7 @@ This guide provides setup instructions for using the Luri dictionary files acros
    **Edit** $\rightarrow$ **Rescan Files**
 
 ### MDict (iOS)
-1. Transfer the compiled `glossary.mdx` file to your iOS device via your preferred file-sharing method (AirDrop, iTunes File Sharing, or Cloud Storage).
+1. Transfer the compiled `.mdx` file to your iOS device via your preferred file-sharing method (AirDrop, iTunes File Sharing, or Cloud Storage).
 2. Launch MDict on your device and configure the library pathway:
    **Settings** $\rightarrow$ **Preference** $\rightarrow$ **External library path** (Select the folder containing your `.mdx` file)
 
