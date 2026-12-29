@@ -8,8 +8,8 @@ This guide provides setup instructions for using the Luri dictionary files acros
 
 ### GoldenDict
 1. Copy the `.mdx` file into your local dictionary library directory:
-   * **Linux/Unix:** `~/.golddict/dictionaries/`
-   * **Windows/macOS:** Use your custom designated dictionary folder.
+  - **Linux/Unix:** `~/.golddict/dictionaries/`
+  - **Windows/macOS:** Use your custom designated dictionary folder.
 2. GoldenDict will index the file automatically upon launch. 
 3. Alternatively, force an immediate manual index update by navigating to:
    **Edit** $\rightarrow$ **Rescan Files**
@@ -30,7 +30,7 @@ This guide provides setup instructions for using the Luri dictionary files acros
 | **a** | `[æ]` | reduced | Fasl | `[fæsl]` |
 | **â** | `[ɑ]` | full | matâ | `[mætɑ]` |
 | **e** | `[e]` | full | Ebrahim | `[ebɾɑhiːm]` |
-| **ê** | `[ə]` | reduced (schwa) | bêřam | `[bəɾam]` |
+| **ė** | `[ə]` | reduced (schwa) | bėřam | `[bəɾam]` |
 | **i** | `[iː]` | full | pił | `[piːł]` |
 | **o** | `[o]` | full | kor | `[koɾ]` |
 | **u** | `[uː]` | full | Yusof | `[juːsof]` |
@@ -48,11 +48,11 @@ This guide provides setup instructions for using the Luri dictionary files acros
 | **c / č** | `[tʃ]` | voiceless postalveolar affricate | čârda | `[tʃɑɾdæ]` |
 | **d** | `[d]` | voiced alveolar stop | Davud | `[dɑvuːd]` |
 | **f** | `[f]` | voiceless labiodental fricative | Fres | `[fɾes]` |
-| **g** | `[g]` | voiced velar stop | gênâyalšun | `[gənɑjælʃuːn]` |
-| **h** | `[h]` | voiceless glottal fricative | Hezeqêyâ | `[hezeqəjɑ]` |
+| **g** | `[g]` | voiced velar stop | gėnâyalšun | `[gənɑjælʃuːn]` |
+| **h** | `[h]` | voiceless glottal fricative | Hezeqėyâ | `[hezeqəjɑ]` |
 | **j** | `[dʒ]` | voiced postalveolar affricate | jiâvâbu | `[dʒiɑvɑbuː]` |
 | **k** | `[k]` | voiceless velar stop | kalâm | `[kælɑm]` |
-| **l** | `[l]` | clear alveolar lateral approximant | Sêleimun | `[səleimuːn]` |
+| **l** | `[l]` | clear alveolar lateral approximant | Sėleimun | `[səleimuːn]` |
 | **ł** | `[ɫ]` | dark/velarized lateral approximant | łat | `[ɫæt]` |
 | **m** | `[m]` | bilabial nasal | Matâ | `[mætɑ]` |
 | **n** | `[n]` | alveolar nasal | nahâtar | `[næhâtæɾ]` |
@@ -77,12 +77,12 @@ This guide provides setup instructions for using the Luri dictionary files acros
 
 ## 3. Key Phonetic Quick Reference
 
-* **š** = `[ʃ]` *(Equivalent to English "sh" in "shoe")*
-* **c / č** = `[tʃ]` *(Equivalent to English "ch" in "chair")*
-* **ł** = `[ɫ]` *(Dark velarized "l" sound, similar to the "ll" in English "ball")*
-* **ṅ** = `[ŋ]` *(Velar nasal, equivalent to the "ng" sequence in English "sing")*
-* **đ** = `[ð]` *(Voiced dental fricative, equivalent to the "th" sound in English "this")*
-* **ǧ** = `[ʁ]` *(Voiced uvular fricative, equivalent to the standard French "r")*
+- **š** = `[ʃ]` *(Equivalent to English "sh" in "shoe")*
+- **c / č** = `[tʃ]` *(Equivalent to English "ch" in "chair")*
+- **ł** = `[ɫ]` *(Dark velarized "l" sound, similar to the "ll" in English "ball")*
+- **ṅ** = `[ŋ]` *(Velar nasal, equivalent to the "ng" sequence in English "sing")*
+- **đ** = `[ð]` *(Voiced dental fricative, equivalent to the "th" sound in English "this")*
+- **ǧ** = `[ʁ]` *(Voiced uvular fricative, equivalent to the standard French "r")*
 
 > [!NOTE]
 > Diacritics modifying standard vowels (**ä**, **ë**, **ö**, **î**, and **ü**) indicate long durations or fronted/centralized vowel shifts specific to Luri phonology.
