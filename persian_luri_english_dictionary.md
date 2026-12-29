@@ -6,12 +6,12 @@
 | آباد | âbây | prosperous / inhabited / cultivated | Southern Luri |
 | آبادی | âbâyi | village / settlement / prosperity | Southern Luri |
 | آب بینی | mof, moř | nasal mucus / snot | Southern Luri |
-| آب بینی خشک شده | kêvel | booger / dried nasal mucus | Southern Luri |
-| آب تنی | mêla | bathing / swimming | Southern Luri |
+| آب بینی خشک شده | kėvel | booger / dried nasal mucus | Southern Luri |
+| آب تنی | mėla | bathing / swimming | Southern Luri |
 | آب‌چکان شدن | čärësan | to drip / to drain | Southern Luri |
 | آب‌چکان کردن | čarnâyan | to drain / to let drip | Southern Luri |
 | آبدزدک | šolboř | mole cricket | Southern Luri |
-| آب دهان | xêla | saliva / spit | Southern Luri |
+| آب دهان | xėla | saliva / spit | Southern Luri |
 | آبراهه | köl, owrow, dara-jü | waterway / channel / culvert | Southern Luri |
 | آب‌ زیرکاه | lim | sly / cunning | Southern Luri |
 | آبستن | owsan | pregnant | Southern Luri |
@@ -40,7 +40,7 @@
 | آرد | pes | flour | Southern Luri |
 | آرزو | vâya, ârz, ârzü | wish / desire | Southern Luri |
 | آرزومند | vâyamand | hopeful / wishful | Southern Luri |
-| آرنج | kêrü | elbow | Southern Luri |
+| آرنج | kėrü | elbow | Southern Luri |
 | آرواره پایین | hilaka, hilaxâr, kâcü | lower jaw / mandible | Southern Luri |
 | آروغ | gârešt | burp / belch | Southern Luri |
 | آزاد | âzây | free | Southern Luri |
@@ -49,7 +49,7 @@
 | آسیاب | âsiyow | mill | Southern Luri |
 | آسیاب کلگ | kalgsâ | acorn mill / hand mill | Southern Luri |
 | آسیابان | liyüna | miller | Southern Luri |
-| آش | šêla | thick soup / pottage | Southern Luri |
+| آش | šėla | thick soup / pottage | Southern Luri |
 | آش آبکی | ow-heřabâ | watery soup / broth | Southern Luri |
 | آش دوغ | duwâ | yogurt soup (ash-e doogh) | Southern Luri |
 | آشکار | diyâr | clear / evident / visible | Southern Luri |
@@ -58,7 +58,7 @@
 | آشیانه | câl | nest | Southern Luri |
 | آغاز | dam-dama | beginning / start | Southern Luri |
 | آغل | âǧol, howšâ | sheepfold / pen | Southern Luri |
-| آغوز | mâsavâ, bardak, lêvi, zak | colostrum | Southern Luri |
+| آغوز | mâsavâ, bardak, lėvi, zak | colostrum | Southern Luri |
 | آفتاب | aftow | sun / sunlight | Southern Luri |
 | آفتاب‌ پرست | teytakom, gargarâk | chameleon / sunflower | Southern Luri |
 | آفتاب گیر | baraftow | sunny / exposed to sunlight | Southern Luri |
@@ -78,20 +78,20 @@
 | آویشن | owrišom | thyme | Southern Luri |
 | آهای | höy | hey! | Southern Luri |
 | آهن | âhen | iron | Southern Luri |
-| آهنگ | mêqüm | melody / tune / song | Southern Luri |
+| آهنگ | mėqüm | melody / tune / song | Southern Luri |
 | آهنگر | ǧorbat, âhencapan | blacksmith | Southern Luri |
 | آیش | qow | fallow land | Southern Luri |
 | آینه | eyna | mirror | Southern Luri |
 | ابتر | taškür | childless / cut off / sterile | Southern Luri |
 | ابر | owr | cloud | Southern Luri |
-| ابرآلود | owrêlü | cloudy / overcast | Southern Luri |
+| ابرآلود | owrėlü | cloudy / overcast | Southern Luri |
 | ابرو | borg | eyebrow | Southern Luri |
 | ابری | owreley | cloudy | Southern Luri |
 | ابری شدن | owr kerdan | to become cloudy | Southern Luri |
 | ابریشم | abrišom | silk | Southern Luri |
 | ابزار | âvera | tool / instrument | Southern Luri |
 | اتاق | tü | room | Southern Luri |
-| اتاقک | kêlatü | small room / booth / cabin | Southern Luri |
+| اتاقک | kėlatü | small room / booth / cabin | Southern Luri |
 | اجاق | câla | stove / hearth | Southern Luri |
 | احشام | dowlat | livestock / cattle | Southern Luri |
 | احمد | Ämay | Ahmad (proper name) | Southern Luri |
@@ -111,14 +111,14 @@
 | اژدها | oždahâ | dragon | Southern Luri |
 | اسب | asp | horse | Southern Luri |
 | اسپند | dinešt | wild rue (esfand) | Southern Luri |
-| استخر | barka, kêlatey, kêlateyn | pool / pond | Southern Luri |
+| استخر | barka, kėlatey, kėlateyn | pool / pond | Southern Luri |
 | استخوان | häs, häsaxün | bone | Southern Luri |
 | استخوان لگن | gük, kät | pelvis / hip bone | Southern Luri |
 | استخوان ماهی | daha | fishbone | Southern Luri |
 | استفراق | Qasyün | vomiting | Southern Luri |
 | استکان | eskâm | tea glass | Southern Luri |
 | اسکاج | darfšür | scouring pad / dish sponge | Southern Luri |
-| اسکی | sorsêra | skiing | Southern Luri |
+| اسکی | sorsėra | skiing | Southern Luri |
 | اسهال | owriqa | diarrhea | Southern Luri |
 | اشتباه | cavâša | mistake / error | Southern Luri |
 | اشعه | tešk | ray / beam | Southern Luri |
@@ -138,9 +138,9 @@
 | ٱلَکی | va vel, velaki | fake / phony / without reason | Southern Luri |
 | الماس | olmâs | diamond | Southern Luri |
 | النگو | halangü | bangle / bracelet | Southern Luri |
-| الهام | sêrüš | inspiration | Southern Luri |
-| امام رضا | êmüm rezâ | Imam Reza | Southern Luri |
-| امامزلده | pir, êmümzâya | shrine (imamzadeh) | Southern Luri |
+| الهام | sėrüš | inspiration | Southern Luri |
+| امام رضا | ėmüm rezâ | Imam Reza | Southern Luri |
+| امامزلده | pir, ėmümzâya | shrine (imamzadeh) | Southern Luri |
 | امان | daxil | mercy / protection / respite | Southern Luri |
 | امداد کردن | amdây kerdan | to help / to provide relief | Southern Luri |
 | امرود | hermü | pear | Southern Luri |
@@ -164,7 +164,7 @@
 | انگل گاو | gavi | cattle parasite / tick | Southern Luri |
 | او | vo | he / she / him / her | Southern Luri |
 | اوایل | dam-dama | early days / beginning | Southern Luri |
-| اوج | gêromba | peak / zenith / height | Southern Luri |
+| اوج | gėromba | peak / zenith / height | Southern Luri |
 | اوج ظهر | jang | high noon | Southern Luri |
 | اوریۊن | telangüšak | mumps | Southern Luri |
 | اولاد | owlây | offspring / children | Southern Luri |
@@ -213,7 +213,7 @@
 | بخار | hofâr | steam / vapor | Southern Luri |
 | بختک | tâpü | sleep paralysis / nightmare | Southern Luri |
 | بخشیدن | bašqidan | to forgive / to bestow | Southern Luri |
-| بخور | bêxür | incense | Southern Luri |
+| بخور | bėxür | incense | Southern Luri |
 | بداخلاق | bayxolq | ill-tempered / moody | Southern Luri |
 | بدجور | baytowr | awkward / nasty / bad | Southern Luri |
 | بدریخت | älešti | ugly / misshapen | Southern Luri |
@@ -222,7 +222,7 @@
 | بدکار | baykâr | wicked / evildoer | Southern Luri |
 | بدن | bayan | body | Southern Luri |
 | برآوردن | varârdan | to fulfill / to bring out | Southern Luri |
-| برابر کردن | kêrâ kerdan | to make equal / to level | Southern Luri |
+| برابر کردن | kėrâ kerdan | to make equal / to level | Southern Luri |
 | برادر | kakâ | brother | Southern Luri |
 | برادر شوهر | berârmira | brother-in-law (husband’s brother) | Southern Luri |
 | برادری | kakâgari | brotherhood | Southern Luri |
@@ -246,11 +246,11 @@
 | برگرداندن | zornâyan | to turn back / to return (tr.) | Southern Luri |
 | برگشتن | dargaštan | to return / to come back | Southern Luri |
 | بریان | baryün | roasted / grilled | Southern Luri |
-| بریدن | bêřiyan | to cut | Southern Luri |
+| بریدن | bėřiyan | to cut | Southern Luri |
 | بریده بریده | korcâl | choppy / broken / cut in pieces | Southern Luri |
 | بریده شدن | börësan | to be cut / to be severed | Southern Luri |
 | بره | bara, kelar | lamb | Southern Luri |
-| بز | capoš, boz, dêboř | goat | Southern Luri |
+| بز | capoš, boz, dėboř | goat | Southern Luri |
 | بزرگ | gap / gapü | big / large / great | Southern Luri |
 | بزغاله | kära | kid (young goat) | Southern Luri |
 | بزنگاه | bezangâ | critical moment / nick of time | Southern Luri |
@@ -267,14 +267,14 @@
 | بلدرچین | kowg-pür | quail | Southern Luri |
 | بلعاندن | bälanâyan | to make swallow / to feed | Southern Luri |
 | بلعیدن | qapnâyan | to swallow / to gulp | Southern Luri |
-| بلند | bêland | tall / long / loud / high | Southern Luri |
-| بلندی | mêlüna, kel | height / elevation / hill | Southern Luri |
+| بلند | bėland | tall / long / loud / high | Southern Luri |
+| بلندی | mėlüna, kel | height / elevation / hill | Southern Luri |
 | بلوط | bali | oak / acorn | Southern Luri |
 | بله | hâ | yes | Southern Luri |
 | بند | bäsmün | band / cord / dam / tie | Southern Luri |
 | بو | bü | smell / odor / scent | Southern Luri |
 | بوگندو | bükerda | smelly / stinky | Southern Luri |
-| بوته | bêta, bonja | bush / shrub | Southern Luri |
+| بوته | bėta, bonja | bush / shrub | Southern Luri |
 | بودن | biyan | to be | Southern Luri |
 | بورانی | ricâl | borani (yogurt dip with vegetables) | Southern Luri |
 | بوسیدن | büs kerdan | to kiss | Southern Luri |
@@ -297,7 +297,7 @@
 | بیرون | särâ | outside / out | Southern Luri |
 | بی ریشه | bi-bon | rootless / baseless | Southern Luri |
 | بیست | bis | twenty | Southern Luri |
-| بی شاخ | hol, hêli | hornless | Southern Luri |
+| بی شاخ | hol, hėli | hornless | Southern Luri |
 | بیشه زار | lob | thicket / grove / marshy woods | Southern Luri |
 | بیضه | gond | testicle | Southern Luri |
 | بیل | bil | shovel / spade | Southern Luri |
@@ -305,7 +305,7 @@
 | بی مادر | asir, qüra | motherless / orphaned | Southern Luri |
 | بیماری | mereng | illness / disease / sickness | Southern Luri |
 | بینا | boř | sighted / seeing | Southern Luri |
-| بینائی | bêřešt | vision / eyesight | Southern Luri |
+| بینائی | bėřešt | vision / eyesight | Southern Luri |
 | بینی | kävor, noft, fir | nose | Southern Luri |
 | بیوه | biva | widow | Southern Luri |
 | پا | pâ | foot / leg | Southern Luri |
@@ -359,11 +359,11 @@
 | پرتو | tešk, tiq | ray / beam of light | Southern Luri |
 | پرچین | cin-cini | hedge / fence | Southern Luri |
 | پرحرف | veřü, veř-veřü | talkative / chatty | Southern Luri |
-| پرخور | xêřâ | glutton / big eater | Southern Luri |
+| پرخور | xėřâ | glutton / big eater | Southern Luri |
 | پرزین | parz | fence / enclosure | Southern Luri |
 | پرسه زدن | pelekësan | to wander / to roam / to loiter | Southern Luri |
 | پرش | bol, gomb | jump / leap | Southern Luri |
-| پر مو | molmêli | hairy | Southern Luri |
+| پر مو | molmėli | hairy | Southern Luri |
 | پرنده | bâhenda / bâyenda | bird | Southern Luri |
 | پرواز کردن | bâl gerötan | to fly | Southern Luri |
 | پروانه | perperüšk | butterfly | Southern Luri |
@@ -377,7 +377,7 @@
 | پژمرده شدن | tihnësan, vâtelâsësan | to wither / to wilt / to droop | Southern Luri |
 | پس | pa | then / so / back | Southern Luri |
 | پسمانده غذا | pas-xün | leftovers / food scraps | Southern Luri |
-| پستان | pësün, gêlün | breast / udder | Southern Luri |
+| پستان | pësün, gėlün | breast / udder | Southern Luri |
 | پستان بند | varün | bra / brassiere | Southern Luri |
 | پسر | koř | boy / son | Southern Luri |
 | پسرخاله | xorzü | cousin (mother’s sister’s son) | Southern Luri |
@@ -389,7 +389,7 @@
 | پشتیبان | mahat | supporter / backer | Southern Luri |
 | پشگل | peškel, gâl | droppings (sheep/goat dung) | Southern Luri |
 | پشم | pašm, nit | wool | Southern Luri |
-| پشم چینی گوسفندان | pašm-bêrün | sheep shearing | Southern Luri |
+| پشم چینی گوسفندان | pašm-bėrün | sheep shearing | Southern Luri |
 | پشم‌دار | pašmina | woolly / hairy | Southern Luri |
 | پشنگ | pešeng, pešenga | splash / spray / drop | Southern Luri |
 | پشه | päša, mürak | mosquito / gnat | Southern Luri |
@@ -491,17 +491,17 @@
 | تراوش کردن | dalniyan | to ooze / to seep / to trickle | Southern Luri |
 | ترد | tort | crisp / brittle / tender | Southern Luri |
 | تردید | deldeli | doubt / hesitation | Southern Luri |
-| ترسو | têřü, zäla-têřü, tarsâlü | coward / fearful | Southern Luri |
+| ترسو | tėřü, zäla-tėřü, tarsâlü | coward / fearful | Southern Luri |
 | ترسیدن | tarsësan | to fear / to be afraid | Southern Luri |
-| ترش | têroš | sour | Southern Luri |
+| ترش | tėroš | sour | Southern Luri |
 | ترک برداشتن | gâzësan | to crack (intr.) | Southern Luri |
 | ترکاندن | gâzanâyan, tarakanâyan | to burst / to pop / to explode (tr.) | Southern Luri |
 | ترکه | tarka | twig / switch / stick | Southern Luri |
 | ترکیدن | tarakësan | to burst / to explode (intr.) | Southern Luri |
 | تریاک | davey tälü | opium | Southern Luri |
 | تسبیح | tazba | prayer beads / rosary | Southern Luri |
-| تسمه | qêšün | belt / strap | Southern Luri |
-| تشک | dêšak, büdün, tapün | mattress | Southern Luri |
+| تسمه | qėšün | belt / strap | Southern Luri |
+| تشک | dėšak, büdün, tapün | mattress | Southern Luri |
 | تشنگی | tešney | thirst | Southern Luri |
 | تشنه | tešna | thirsty | Southern Luri |
 | تعارف | tälif | compliment / offering / formality (ta’arof) | Southern Luri |
@@ -550,7 +550,7 @@
 | توبره | torba, tivari | feedbag / nosebag / pouch | Southern Luri |
 | توبره به دوش | torba-kaš | carrying a sack / beggar | Southern Luri |
 | توپ | gü | ball / cannon | Southern Luri |
-| توپیدن | ǧêranâyan | to snap at / to shout at | Southern Luri |
+| توپیدن | ǧėranâyan | to snap at / to shout at | Southern Luri |
 | توت | ti, tit | mulberry | Southern Luri |
 | تورم | pandüm | swelling / inflammation | Southern Luri |
 | تو راهی | menräyi | on the way / unborn baby | Southern Luri |
@@ -559,11 +559,11 @@
 | توفان | tifün | storm / tempest | Southern Luri |
 | توله | tila, güra | pup / cub / whelp | Southern Luri |
 | توله خرس | güla, güla-xers | bear cub | Southern Luri |
-| توله سگ | tila-kêti | puppy | Southern Luri |
+| توله سگ | tila-kėti | puppy | Southern Luri |
 | توله گراز | jira, döra, jong | wild boar piglet | Southern Luri |
 | تو نگو | tamâ | it turned out / little did one know | Southern Luri |
-| ته‌دیگ | bêřan, kerker | crispy rice crust (tahdig) | Southern Luri |
-| تهوع | del-šêküfa | nausea | Southern Luri |
+| ته‌دیگ | bėřan, kerker | crispy rice crust (tahdig) | Southern Luri |
+| تهوع | del-šėküfa | nausea | Southern Luri |
 | تهی‌دستی | faqiri | poverty / destitution | Southern Luri |
 | تیر چوبی | tira, mäya | wooden beam / pole | Southern Luri |
 | تیزبین | tiya-zeř | sharp-eyed / observant | Southern Luri |
@@ -573,7 +573,7 @@
 | تیغه چاقو | dam-cakü | knife blade | Southern Luri |
 | تیمار | qašow | grooming / caring for | Southern Luri |
 | تیمم | teymüm | dry ablution (tayammum) | Southern Luri |
-| تیهو | têhi | see-see partridge | Southern Luri |
+| تیهو | tėhi | see-see partridge | Southern Luri |
 | جا | jâ | place / spot | Southern Luri |
 | جاجیم | jâjim | jajim (flat-woven wool rug) | Southern Luri |
 | جادو | jâyü | magic / sorcery | Southern Luri |
@@ -592,7 +592,7 @@
 | جدا شدن | târësan, talgehësan | to separate (intr.) | Southern Luri |
 | جدا کردن | târanâyan | to separate (tr.) | Southern Luri |
 | جرات | jörat | courage / bravery / boldness | Southern Luri |
-| جرعه | gêlop | sip / gulp / swallow | Southern Luri |
+| جرعه | gėlop | sip / gulp / swallow | Southern Luri |
 | جرقه | cereng | spark | Southern Luri |
 | جرم | jorb | crime / guilt / dirt | Southern Luri |
 | جریمه | janiba | fine / penalty | Southern Luri |
@@ -624,7 +624,7 @@
 | جوانه | taja, tif | bud / sprout | Southern Luri |
 | جوجه | jija, tila | chick | Southern Luri |
 | جوجه تیغی | jüla | hedgehog / porcupine | Southern Luri |
-| جوجه خروس | bacaǧêrüs | cockerel / young rooster | Southern Luri |
+| جوجه خروس | bacaǧėrüs | cockerel / young rooster | Southern Luri |
 | جوراب | jürow | sock | Southern Luri |
 | جوش صورت | fizer | pimple / acne | Southern Luri |
 | جوشاندن | jüšanâyan | to boil (tr.) | Southern Luri |
@@ -675,7 +675,7 @@
 | چسباندن | casbanâyan, disanâyan | to stick / to glue (tr.) | Southern Luri |
 | چسبناک | melüc, müc | sticky / viscous | Southern Luri |
 | چسبیدن | caspësan, disësan | to stick / to adhere (intr.) | Southern Luri |
-| چُسیدن | têsiyan | to fart (silently) | Southern Luri |
+| چُسیدن | tėsiyan | to fart (silently) | Southern Luri |
 | چشم | tiya | eye | Southern Luri |
 | چشم به راه | tiyarey | awaiting / expecting | Southern Luri |
 | چشیدن | tüm kašiyan | to taste | Southern Luri |
@@ -692,11 +692,11 @@
 | چنگال | ceng, cang, penjer | fork / claw | Southern Luri |
 | چوب | cü | wood / stick | Southern Luri |
 | چوبی | cüyi | wooden | Southern Luri |
-| چوپان | cêpün | shepherd | Southern Luri |
+| چوپان | cėpün | shepherd | Southern Luri |
 | چوپان گاو | gâpün | cowherd | Southern Luri |
-| چوغا | cêqa | chogha (traditional Bakhtiari/Luri cloak) | Southern Luri |
+| چوغا | cėqa | chogha (traditional Bakhtiari/Luri cloak) | Southern Luri |
 | چهار دست و پا | cangapel | on all fours | Southern Luri |
-| چهارگوش | cârkêca | square / four-cornered | Southern Luri |
+| چهارگوش | cârkėca | square / four-cornered | Southern Luri |
 | چهارلایه | câr-tâ | four-layered | Southern Luri |
 | چهل | cel | forty | Southern Luri |
 | چیدن | cinâyan | to pick / to arrange / to pluck | Southern Luri |
@@ -715,7 +715,7 @@
 | حصار | čer | fence; enclosure | Southern Luri |
 | حصار | čir | fence; enclosure | Southern Luri |
 | حصار | kařa | fence; enclosure | Southern Luri |
-| حفره | keraki / kêroft | cavity; hole; crevice | Southern Luri |
+| حفره | keraki / kėroft | cavity; hole; crevice | Southern Luri |
 | حلاجی شدن | tešgehësan | to be carded (cotton/wool) | Southern Luri |
 | حلاجی کردن | tešganâyan | to card (cotton/wool) | Southern Luri |
 | حلق | xer | throat; pharynx | Southern Luri |
@@ -724,14 +724,14 @@
 | حمله بردن | šuranâyan | to launch an attack | Southern Luri |
 | حمله‌ور شدن | čörnâyan | to charge; pounce upon | Southern Luri |
 | حنا | henâ | henna | Southern Luri |
-| حنجره | ǧonǧêri | larynx; windpipe | Southern Luri |
+| حنجره | ǧonǧėri | larynx; windpipe | Southern Luri |
 | حوضچه | čälaki | small pond; basin | Southern Luri |
 | حیاط | howš / howša | courtyard; yard | Southern Luri |
 | حیدر | heiyar | Heydar (proper name) | Southern Luri |
 | | sar-juma | menstruation | Southern Luri |
 | خار | xâr | thorn; spine | Southern Luri |
 | خار | deřa | thorn; spine | Southern Luri |
-| خاراندن | xârênâyan / xârnâyan | to scratch; itch | Southern Luri |
+| خاراندن | xârėnâyan / xârnâyan | to scratch; itch | Southern Luri |
 | خارپشت | zozušk / zozuk | hedgehog | Southern Luri |
 | خارزار | xârdun / deřadun | bramble; thorn thicket | Southern Luri |
 | خار و خاشاک | daǧal | brushwood; twigs and debris | Southern Luri |
@@ -740,7 +740,7 @@
 | خاک | gel | soil; earth; dirt | Southern Luri |
 | خاک‌آلود | gelâlu | dusty; muddy; soil-covered | Southern Luri |
 | خاکستر | xol / xol-mar | ash; ashes | Southern Luri |
-| خاک‌انداز | xêlärof | dustpan | Southern Luri |
+| خاک‌انداز | xėlärof | dustpan | Southern Luri |
 | خاگینه | xâgina | egg omelet; frittata | Southern Luri |
 | خالکوبی | xâl | tattoo | Southern Luri |
 | خال | nešuna | mole | Southern Luri |
@@ -774,11 +774,11 @@
 | خرمن | pölak | harvest heap; threshing floor | Southern Luri |
 | خرمن‌کوب | barji | thresher | Southern Luri |
 | خرمن کوفتن | âlun kerdan | to thresh grain | Southern Luri |
-| خرناس | xêřa | snore; snoring | Southern Luri |
+| خرناس | xėřa | snore; snoring | Southern Luri |
 | خر | nara-xar | donkey | Southern Luri |
 | خر و گاو | tanxâ | donkey and cow; livestock | Southern Luri |
-| خروس | ǧêrus | rooster | Southern Luri |
-| خروس‌خوان | ǧêrus-xun | cockcrow | Southern Luri |
+| خروس | ǧėrus | rooster | Southern Luri |
+| خروس‌خوان | ǧėrus-xun | cockcrow | Southern Luri |
 | خریدار | besün | buyer; purchaser | Southern Luri |
 | خروس اخته شده | xasi | capon | Southern Luri |
 | خزان | ǧazün | autumn; fall | Southern Luri |
@@ -804,7 +804,7 @@
 | خفه کردن | tâsanâyan | to suffocate; strangle | Southern Luri |
 | خلال چوب | četelik | wooden splinter | Southern Luri |
 | خلال دندان | xâs-xâs | toothpick | Southern Luri |
-| خلاندن | sêkanâyan | to poke; prod; shove | Southern Luri |
+| خلاندن | sėkanâyan | to poke; prod; shove | Southern Luri |
 | خلط | axtof | phlegm; sputum | Southern Luri |
 | خلوت | xalfat | secluded; private | Southern Luri |
 | خم کردن | jarnâyan | to bend; curve | Southern Luri |
@@ -813,14 +813,14 @@
 | خمیده‌گوش | vâl | lop-eared | Southern Luri |
 | خمیر | xamir | dough | Southern Luri |
 | خندیدن | xandësan | to laugh | Southern Luri |
-| خنک | xênok / kül | cool; chilly | Southern Luri |
+| خنک | xėnok / kül | cool; chilly | Southern Luri |
 | | xow | sleep; dream | Southern Luri |
 | خورجین | sala | saddlebag | Southern Luri |
 | خورجینک | xurjek | small saddlebag | Southern Luri |
 | خوردن | xardan | to eat; drink | Southern Luri |
 | خوردنی | xarâ | edible; food | Southern Luri |
 | خوریدن | xârësan | to itch | Southern Luri |
-| خورنده | xardâr / xêrâ | eater; corrosive; consumer | Southern Luri |
+| خورنده | xardâr / xėrâ | eater; corrosive; consumer | Southern Luri |
 | خوش‌شانس | merd-baxt | lucky; fortunate | Southern Luri |
 | خوشه | xuš | cluster; bunch; ear (of grain) | Southern Luri |
 | خوشه پروین | pâriz | Pleiades | Southern Luri |
@@ -856,7 +856,7 @@
 | داس | dâs | sickle | Southern Luri |
 | داشتن | dâštan | to have | Southern Luri |
 | داغ | zorg / deröšom | hot; branding; bereaved | Southern Luri |
-| داغان | holmün / xord-o-xêlun | shattered; devastated | Southern Luri |
+| داغان | holmün / xord-o-xėlun | shattered; devastated | Southern Luri |
 | دالان | dâlün | corridor; hallway | Southern Luri |
 | داماد | dümâ | groom; son-in-law | Southern Luri |
 | دامن | kenâr | skirt; foothills; edge | Southern Luri |
@@ -877,22 +877,22 @@
 | درختزار | dârdun | grove; woodland | Southern Luri |
 | درخشش | berqa | shine; brilliance | Southern Luri |
 | درز | düz | seam; crack | Southern Luri |
-| درست | dêros | right; correct; intact | Southern Luri |
+| درست | dėros | right; correct; intact | Southern Luri |
 | درشت | dolg | coarse; large; bulky | Southern Luri |
 | در عوض | telä | instead; in exchange | Southern Luri |
 | درفش | drowš | awl | Southern Luri |
 | درمانده | velengâr | helpless; destitute | Southern Luri |
 | دروازه | dartâ | gate | Southern Luri |
-| دروغ | dêru | lie; falsehood | Southern Luri |
+| دروغ | dėru | lie; falsehood | Southern Luri |
 | دروگر | bâziyâr | harvester; reaper | Southern Luri |
 | درویش | dâriš | dervish | Southern Luri |
 | دره | dara / lavâr | valley; gorge | Southern Luri |
 | دریچه | dariča | small window; hatch | Southern Luri |
 | دریدن | derdan / dernâyan | to tear; rip | Southern Luri |
-| دریده | šêra | torn; shameless/bold | Southern Luri |
-| دزد | dêzu / doz | thief | Southern Luri |
-| دزدکی | va dozdêzaki | stealthily; on the sly | Southern Luri |
-| دزدی | dêzi | theft | Southern Luri |
+| دریده | šėra | torn; shameless/bold | Southern Luri |
+| دزد | dėzu / doz | thief | Southern Luri |
+| دزدکی | va dozdėzaki | stealthily; on the sly | Southern Luri |
+| دزدی | dėzi | theft | Southern Luri |
 | دست | däs | hand | Southern Luri |
 | دست دوم | nimdâr | second-hand; used | Southern Luri |
 | دست و صورت | dësri | hands and face | Southern Luri |
@@ -906,7 +906,7 @@
 | دل‌‌نگرانی | talvâsa | worry; anxiety | Southern Luri |
 | دلاک | xâtir | bath attendant; barber | Southern Luri |
 | دم (دنباله) | din | tail | Southern Luri |
-| دم بریده | kol / kêla / kêlu | dock-tailed; cropped | Southern Luri |
+| دم بریده | kol / kėla / kėlu | dock-tailed; cropped | Southern Luri |
 | دم سفید | šül | white-tailed | Southern Luri |
 | دم غروب | pasinün / dam-a-pasin | dusk; twilight | Southern Luri |
 | دم میوه | kot | stem of fruit | Southern Luri |
@@ -920,10 +920,10 @@
 | دغلکار | gö-bâz | cheat; trickster | Southern Luri |
 | دفعه | däfa / däf | time; occasion | Southern Luri |
 | دقیقه | daqa | minute | Southern Luri |
-| دکان | dêkun | shop; stall | Southern Luri |
+| دکان | dėkun | shop; stall | Southern Luri |
 | دکتر | dogdor | doctor | Southern Luri |
-| دو تکه | dê-kal | two pieces | Southern Luri |
-| دو دل | dê-del | indecisive; ambivalent | Southern Luri |
+| دو تکه | dė-kal | two pieces | Southern Luri |
+| دو دل | dė-del | indecisive; ambivalent | Southern Luri |
 | دوازده | duwâza | twelve | Southern Luri |
 | دواندن | downâyan | to make run | Southern Luri |
 | دوباره | ham / azbâra | again | Southern Luri |
@@ -932,14 +932,14 @@
 | دور | dir | far; distant | Southern Luri |
 | دوشیدن | dötan | to milk | Southern Luri |
 | دوغ | dü | yogurt drink (doogh) | Southern Luri |
-| دوقلو | jom / jêmêlu | twins | Southern Luri |
+| دوقلو | jom / jėmėlu | twins | Southern Luri |
 | دوک | dik | spindle | Southern Luri |
 | | čëra | Liestock Sgears | Southern Luri |
 | دوم | diyom | second | Southern Luri |
 | دونده | downâ | runner | Southern Luri |
 | دویدن | dowkësan / jësan | to run | Southern Luri |
 | ده (روستا) | dë | village | Southern Luri |
-| دهان | dêhün / kap | mouth | Southern Luri |
+| دهان | dėhün / kap | mouth | Southern Luri |
 | دید و بازدید | yak-bini | visiting; mutual visits | Southern Luri |
 | دیدن | diyan | to see | Southern Luri |
 | دیر | dir | late; slow | Southern Luri |
@@ -972,9 +972,9 @@
 | رد پا | pei / jei-pâ | footprint; track | Southern Luri |
 | رد شدن | četësan | to pass by; cross | Southern Luri |
 | رساندن | rasondan | to deliver; convey | Southern Luri |
-| رسوب | kêlâřa / šurâ | sediment; deposit | Southern Luri |
+| رسوب | kėlâřa / šurâ | sediment; deposit | Southern Luri |
 | رضایت | rezâ | consent; satisfaction | Southern Luri |
-| رعد و برق | ǧêromterâq | thunder and lightning | Southern Luri |
+| رعد و برق | ǧėromterâq | thunder and lightning | Southern Luri |
 | رعشه‌دار | belarsü | tremulous; shaky | Southern Luri |
 | رفتن | rätan | to go | Southern Luri |
 | رقصیدن | varbâzësan | to dance | Southern Luri |
@@ -1002,14 +1002,14 @@
 | روش | ravešt | method; way | Southern Luri |
 | روشن | rüšen, boř | bright; lit; clear | Southern Luri |
 | روغن | rüǧan | oil; fat | Southern Luri |
-| روغن حیوانی | rüǧan ê xaš | clarified butter; ghee | Southern Luri |
+| روغن حیوانی | rüǧan ė xaš | clarified butter; ghee | Southern Luri |
 | روفتن | roftan | to sweep | Southern Luri |
-| رونما | ri-gêšun | unveiling gift; cover | Southern Luri |
+| رونما | ri-gėšun | unveiling gift; cover | Southern Luri |
 | روی (فلز) | ruyi / ruhi | zinc | Southern Luri |
 | رویه | dima | surface; lining; side | Southern Luri |
 | رویشگاه دم | dima-kun | rump; tail base | Southern Luri |
 | ریختن | rëtan | to pour; spill; shed | Southern Luri |
-| ریزه میزه | xordêlu / kêčêlu-mêčêlu | tiny bits; odds and ends | Southern Luri |
+| ریزه میزه | xordėlu / kėčėlu-mėčėlu | tiny bits; odds and ends | Southern Luri |
 | ریسمان | bäsmün | rope; cord | Southern Luri |
 | ریسیدن | čer-čer kerdan | to spin (yarn) | Southern Luri |
 | ریش ریش | teška-teška | frayed; tattered | Southern Luri |
@@ -1024,7 +1024,7 @@
 | زالو | zäli | leech | Southern Luri |
 | زاییدن | zâyiyan / zâhësan | to give birth | Southern Luri |
 | زبان‌بسته | zown-bäsa | dumb; speechless | Southern Luri |
-| زبان کوچک | ǧêrüsak / merüki | uvula | Southern Luri |
+| زبان کوچک | ǧėrüsak / merüki | uvula | Southern Luri |
 | زخمی | šal / zaxmâlu | wounded; injured | Southern Luri |
 | زدن | zeiyan | to hit; strike | Southern Luri |
 | زده شدن | zänësan | to be struck/hit | Southern Luri |
@@ -1057,7 +1057,7 @@
 | زوزه گربه | vang | cat's yowl/mew | Southern Luri |
 | زهدان | bačadun | uterus; womb | Southern Luri |
 | زهره‌ترک | zäla-deri / holmât | terrified; scared stiff | Southern Luri |
-| زیرلفظی | zowun-gêšun | betrothal/gift word | Southern Luri |
+| زیرلفظی | zowun-gėšun | betrothal/gift word | Southern Luri |
 | ساده‌لوح | liva / satul / sâvila | naive; gullible | Southern Luri |
 | ساطور | qama | cleaver | Southern Luri |
 | ساعت | sât | hour; clock; watch | Southern Luri |
@@ -1069,7 +1069,7 @@
 | سایه‌گیر | nesä | shaded spot | Southern Luri |
 | ساییدن | sâhanâyan | to rub; grind; abrade | Southern Luri |
 | سبد | sala | basket | Southern Luri |
-| سبزقبا | kêrüšk | European roller (bird) | Southern Luri |
+| سبزقبا | kėrüšk | European roller (bird) | Southern Luri |
 | سبزه‌زار | mašil / mâhur | meadow; grassland | Southern Luri |
 | سبک‌سر | fertaki | frivolous; light-headed | Southern Luri |
 | سبوس | süs | bran | Southern Luri |
@@ -1079,7 +1079,7 @@
 | ستاندن | sunâyan / ësayan | to take; receive | Southern Luri |
 | ستاننده | besün | taker; recipient | Southern Luri |
 | ستون | setin, tirak, gerz | pillar; column | Southern Luri |
-| ستون فقرات | band ê kamar | spine; backbone | Southern Luri |
+| ستون فقرات | band ė kamar | spine; backbone | Southern Luri |
 | ستوه | čenak | exhausted; worn out | Southern Luri |
 | سحری | pâs-a-šum | pre-dawn meal (suhur) | Southern Luri |
 | سخت‌گذر | birä | impassable; rugged | Southern Luri |
@@ -1090,16 +1090,16 @@
 | سرازیر | bâlâ-zir | sloping downward; pouring | Southern Luri |
 | سرازیر شدن | risësan | to pour down; descend | Southern Luri |
 | سرازیری | sar-a-ziri | downhill slope | Southern Luri |
-| سراشیبی | pänâ-têři | steep descent | Southern Luri |
+| سراشیبی | pänâ-tėři | steep descent | Southern Luri |
 | سربالایی | sar-a-bâlei | uphill slope | Southern Luri |
 | سرپرست | sâmi | guardian; supervisor | Southern Luri |
 | سرحال | ǧot | lively; in good spirits | Southern Luri |
 | سرخک | sörü | measles | Southern Luri |
 | سرخوردن | sörësan | to slip; slide | Southern Luri |
 | سردسته | sar-tavâl | ringleader | Southern Luri |
-| سرد و گرم | dê-havâ | hot and cold; experienced | Southern Luri |
-| سرسره | sor-sêra / qon-sêra | slide | Southern Luri |
-| سرشب | sar-ê-šum / dam-a-šow | early evening | Southern Luri |
+| سرد و گرم | dė-havâ | hot and cold; experienced | Southern Luri |
+| سرسره | sor-sėra / qon-sėra | slide | Southern Luri |
+| سرشب | sar-ė-šum / dam-a-šow | early evening | Southern Luri |
 | سرشناس | sar-diyâr | well-known; prominent | Southern Luri |
 | سرشیر | tük | clotted cream; kaymak | Southern Luri |
 | سرفه | kofa | cough | Southern Luri |
@@ -1109,7 +1109,7 @@
 | سرگیجه | sar-jiga | dizziness; vertigo | Southern Luri |
 | سرگین‌غلتان | gi-teran / gâzerin | dung beetle | Southern Luri |
 | سرما | süm | cold (temperature) | Southern Luri |
-| سرماخوردگی | čeimün / čêmür | common cold | Southern Luri |
+| سرماخوردگی | čeimün / čėmür | common cold | Southern Luri |
 | سر و صدا | qâl-per | noise; commotion | Southern Luri |
 | سرو کوهی | vol | wild juniper/cypress | Southern Luri |
 | سست | sös | loose; weak; slack | Southern Luri |
@@ -1130,8 +1130,8 @@
 | سورمه | sirma | kohl; antimony | Southern Luri |
 | سوزن | sizan | needle | Southern Luri |
 | سوسمار | zärmâri | lizard | Southern Luri |
-| سوهان | sêhun / dubor | file; rasp | Southern Luri |
-| سیاه‌چادر | bêhun | black nomad tent | Southern Luri |
+| سوهان | sėhun / dubor | file; rasp | Southern Luri |
+| سیاه‌چادر | bėhun | black nomad tent | Southern Luri |
 | سیاه‌‌چرده | së-bala | swarthy; dark-complexioned | Southern Luri |
 | سیاه‌چشم | tiya-kâl | dark-eyed | Southern Luri |
 | سیاه‌فام | sëpal | dark-hued | Southern Luri |
@@ -1144,7 +1144,7 @@
 | سینه | sina | chest; breast | Southern Luri |
 | سینه پهلو | lâta-päli | pneumonia; pleurisy | Southern Luri |
 | سینه‌چاک | haqa-câk | ardent; devoted | Southern Luri |
-| سینه‌خیز | kom-sêra / sina-sâ | crawling on belly | Southern Luri |
+| سینه‌خیز | kom-sėra / sina-sâ | crawling on belly | Southern Luri |
 | شاخدار | šâxin | horned | Southern Luri |
 | شاخه | laǧa / lây / kaxa / čelak | branch; bough | Southern Luri |
 | شاد | šây | happy; joyful | Southern Luri |
@@ -1173,7 +1173,7 @@
 | شخصی | šasxi | personal; private | Southern Luri |
 | شخم | šöm | plowing | Southern Luri |
 | شدن | vâbiyan | to become | Southern Luri |
-| شرشر | kêlüfa / šor-šor | trickling; gushing sound | Southern Luri |
+| شرشر | kėlüfa / šor-šor | trickling; gushing sound | Southern Luri |
 | شرم | šarm | shame; modesty | Southern Luri |
 | شرور | šarâk / šar-šarü | mischievous; wicked | Southern Luri |
 | شستن | šoštan | to wash | Southern Luri |
@@ -1181,7 +1181,7 @@
 | شش (ریه) | šoš | lung | Southern Luri |
 | ششصد | šašsay | six hundred | Southern Luri |
 | شعله | berâza / gorâza | flame | Southern Luri |
-| شعور | šêhür | sense; awareness | Southern Luri |
+| شعور | šėhür | sense; awareness | Southern Luri |
 | شغال | türâ | jackal | Southern Luri |
 | شفتالو | šaftâli | peach | Southern Luri |
 | شقه شدن | telišësan | to split lengthwise | Southern Luri |
@@ -1191,13 +1191,13 @@
 | شکاف‌دار | čâk-dâr | cracked; cleft | Southern Luri |
 | شکاف برداشتن | čâkësan | to crack; split | Southern Luri |
 | شکافتن | čakanâyan | to cleave; split | Southern Luri |
-| شکست | bêřešmün | defeat; break | Southern Luri |
+| شکست | bėřešmün | defeat; break | Southern Luri |
 | شکم | kom / tel | belly; abdomen | Southern Luri |
 | شکم‌دار | telin | potbellied; pregnant | Southern Luri |
-| شکم کوچک | kêmül | small-bellied | Southern Luri |
+| شکم کوچک | kėmül | small-bellied | Southern Luri |
 | شکم گنده | kombük | big-bellied | Southern Luri |
 | شکمبه | hira | tripe; paunch | Southern Luri |
-| شکمو | kêmin | gluttonous | Southern Luri |
+| شکمو | kėmin | gluttonous | Southern Luri |
 | شکوفه بلوط | qazül | oak blossom | Southern Luri |
 | شلتوک | čaltik | paddy; unhusked rice | Southern Luri |
 | شلخته | ševerakü / šangal-šever | slovenly; messy | Southern Luri |
@@ -1240,7 +1240,7 @@
 | طرف | bâl | side; direction | Southern Luri |
 | طعم | tüm | taste; flavor | Southern Luri |
 | طلوع | aftow-zanun | sunrise | Southern Luri |
-| طناب | tanâf / gêši / veris | rope | Southern Luri |
+| طناب | tanâf / gėši / veris | rope | Southern Luri |
 | طویله | gâyün | stable; barn | Southern Luri |
 | ظرف | darf | vessel; dish | Southern Luri |
 | ظرف و ظروف | darf-o-dül | dishes; tableware | Southern Luri |
@@ -1314,7 +1314,7 @@
 | فرو رفتن | čapësan | to sink; submerge | Southern Luri |
 | فرو ریختن | römësan / tombesan | to collapse; cave in | Southern Luri |
 | فرو ریزاندن | romnâyan / varjomnâyan | to demolish; bring down | Southern Luri |
-| فروختن | fêrötan / fêrušanâyan | to sell | Southern Luri |
+| فروختن | fėrötan / fėrušanâyan | to sell | Southern Luri |
 | فرونشستن | vânešäsan | to subside; settle | Southern Luri |
 | فریاد | gâla / qira / jâr | shout; scream | Southern Luri |
 | فریب | ferib | deception; trick | Southern Luri |
@@ -1327,7 +1327,7 @@
 | فلان | felün / felüna | so-and-so | Southern Luri |
 | فنجان | küp | cup | Southern Luri |
 | فهمیده | dalü | understanding; sensible | Southern Luri |
-| قابلمه | digüli / dilama / kêmâči | pot; saucepan | Southern Luri |
+| قابلمه | digüli / dilama / kėmâči | pot; saucepan | Southern Luri |
 | قابله | mamâča / nowča | midwife | Southern Luri |
 | قاپیدن | varuwândan | to snatch; grab | Southern Luri |
 | قاچ شدن | ǧâšehësan | to slip away | Southern Luri |
@@ -1340,9 +1340,9 @@
 | قالیباف | xâlin-bâf | carpet weaver | Southern Luri |
 | قامت | lâǧ / dâr | stature; height | Southern Luri |
 | قایم | pän-pür | hidden; tight | Southern Luri |
-| قایم‌موشک | xênâtapak | hide-and-seek | Southern Luri |
+| قایم‌موشک | xėnâtapak | hide-and-seek | Southern Luri |
 | قبرستان | ǧabrësün | cemetery | Southern Luri |
-| قد بلند | šelâl / lâǧ-bêland | tall | Southern Luri |
+| قد بلند | šelâl / lâǧ-bėland | tall | Southern Luri |
 | قدم | seleng | step; pace | Southern Luri |
 | قدیم | ǧayim | ancient; old | Southern Luri |
 | قرآن | ǧörân | Quran | Southern Luri |
@@ -1354,17 +1354,17 @@
 | قشون | ǧešen | army; troops | Southern Luri |
 | قصه | matil | story; tale | Southern Luri |
 | قطره | top | drop | Southern Luri |
-| قلاب | ǧêlâba / kam / haraka | hook | Southern Luri |
-| قلب | gêlop | heart | Southern Luri |
+| قلاب | ǧėlâba / kam / haraka | hook | Southern Luri |
+| قلب | gėlop | heart | Southern Luri |
 | قلب و جگر | del-jigar | heart and liver | Southern Luri |
 | قلدر | kok | bully | Southern Luri |
 | قلعه | qala | fortress; castle | Southern Luri |
-| قلقلک | xanda-xêlü | tickle | Southern Luri |
+| قلقلک | xanda-xėlü | tickle | Southern Luri |
 | قلوه‌سنگ | kočok kö-tor | cobblestone; pebble | Southern Luri |
 | قنداق | lula-pitan / lelu-pitan | swaddling | Southern Luri |
 | قورباغه | bak / korbak | frog | Southern Luri |
 | قورت دادن | ǧüt dâyan | to swallow | Southern Luri |
-| قوطی | qêti | can; box; tin | Southern Luri |
+| قوطی | qėti | can; box; tin | Southern Luri |
 | قهقهه | heřa | burst of laughter | Southern Luri |
 | قی چشم | maraq | eye discharge; rheum | Southern Luri |
 | کاردک | hesüm | palette knife; scraper | Southern Luri |
@@ -1372,7 +1372,7 @@
 | کاش | xaška | if only; I wish | Southern Luri |
 | کاشتن | kâliđan | to plant | Southern Luri |
 | کاغذ | qâǧoz | paper | Southern Luri |
-| کاکل | kêlowtin | tuft; crest; forelock | Southern Luri |
+| کاکل | kėlowtin | tuft; crest; forelock | Southern Luri |
 | کام | kap | palate; desire | Southern Luri |
 | کاه | kä | straw | Southern Luri |
 | کاهدان | käyün | straw loft/barn | Southern Luri |
@@ -1381,8 +1381,8 @@
 | کپک | pir / pirak / pirmaha | mold; mildew | Southern Luri |
 | کپک‌زده | pirak-pirak | moldy | Southern Luri |
 | کج و معوج | xâl-pelit / fâč-o-fič | crooked; zigzag | Southern Luri |
-| کچل | čakal / hêlelü | bald | Southern Luri |
-| کدام‌سو | küčêno | which way | Southern Luri |
+| کچل | čakal / hėlelü | bald | Southern Luri |
+| کدام‌سو | küčėno | which way | Southern Luri |
 | کدام‌ها | küno | which ones | Southern Luri |
 | کدامیک | küaki | which one | Southern Luri |
 | کدبانو | keibenü | housewife; hostess | Southern Luri |
@@ -1392,7 +1392,7 @@
 | کرت | korta | plot; garden bed | Southern Luri |
 | کرت شالیزار | gürow | paddy plot | Southern Luri |
 | کرت کوچک | bačül | small plot | Southern Luri |
-| کرچ (مرغ) | kêrok | broody (hen) | Southern Luri |
+| کرچ (مرغ) | kėrok | broody (hen) | Southern Luri |
 | کرخت | čaval / dond | numb; torpid | Southern Luri |
 | کردن | kerdan | to do; make | Southern Luri |
 | کرفس | kelows | celery | Southern Luri |
@@ -1402,14 +1402,14 @@
 | کرنا | karenâ | horn (instrument) | Southern Luri |
 | کره اسب | nüzin | foal; colt | Southern Luri |
 | کره خر | nu-pâlin / howli-xar | donkey foal | Southern Luri |
-| کره شتر | kêra-maji | camel calf | Southern Luri |
-| کز کرده | kêzêrük | cowering; huddled | Southern Luri |
+| کره شتر | kėra-maji | camel calf | Southern Luri |
+| کز کرده | kėzėrük | cowering; huddled | Southern Luri |
 | کشتار | koštehešt | massacre; slaughter | Southern Luri |
 | کشتن | koštan | to kill | Southern Luri |
 | کشته | košta | killed; slain | Southern Luri |
 | کشته شدن | koštehësan | to be killed | Southern Luri |
 | کشک | kašk | whey cheese; kashk | Southern Luri |
-| کشکک زانو | kašk ê zuni | kneecap; patella | Southern Luri |
+| کشکک زانو | kašk ė zuni | kneecap; patella | Southern Luri |
 | کشمش | meyiz | raisin | Southern Luri |
 | کشمکش | ger-kaš | struggle; tug-of-war | Southern Luri |
 | کف‌آلود | kaf-kafi | foamy; frothy | Southern Luri |
@@ -1421,14 +1421,14 @@
 | کفشدوزک | qâfela | ladybug | Southern Luri |
 | کفگیر | bära | skimmer; slotted spoon | Southern Luri |
 | کفن | dafen | shroud | Southern Luri |
-| کلاه | kêlä | hat; cap | Southern Luri |
+| کلاه | kėlä | hat; cap | Southern Luri |
 | کلاغ | kalâ | crow | Southern Luri |
 | کاسه | šarbatin / jüm | bowl | Southern Luri |
 | کلاف نخ | keran / keren | skein of thread | Southern Luri |
 | کلبه | kalâtu | hut; cabin | Southern Luri |
-| کلفت | kêloft | thick; | Southern Luri |
+| کلفت | kėloft | thick; | Southern Luri |
 | کلنگ | keland | pickaxe | Southern Luri |
-| کلوخ‌دار | kêlom-kêlomi | cloddy; lumpy | Southern Luri |
+| کلوخ‌دار | kėlom-kėlomi | cloddy; lumpy | Southern Luri |
 | کله‌پاچه | kala-pâ / sar-pâ | head and trotters dish | Southern Luri |
 | کله‌جوش | kalajuš | kalajush (yogurt-walnut soup) | Southern Luri |
 | کله‌گنده | sar-gapü | bigwig; big-headed | Southern Luri |
@@ -1457,8 +1457,8 @@
 | کنیز | men-däsi | maidservant | Southern Luri |
 | کوباندن | künâyan | to pound; beat | Southern Luri |
 | کوتاه | kütâ | short | Southern Luri |
-| کوتوله | jeǧatay / kêzol | dwarf; midget | Southern Luri |
-| کوچ | mâl-bârkênün | migration; nomad move | Southern Luri |
+| کوتوله | jeǧatay / kėzol | dwarf; midget | Southern Luri |
+| کوچ | mâl-bârkėnün | migration; nomad move | Southern Luri |
 | کوچک | kočkü / koškü | small; little | Southern Luri |
 | کوچک‌گوش | kař | small-eared | Southern Luri |
 | کوچه | čika | alley; lane | Southern Luri |
@@ -1466,13 +1466,13 @@
 | کوفتن | kuwanâyan | to pound; crush | Southern Luri |
 | کوفته شدن | kuhësan / gepësan | to be bruised/pounded | Southern Luri |
 | کولاک | bây-o-čowǧun / bây-rüfa | blizzard | Southern Luri |
-| کوهان | kox / kêxun / mol | hump | Southern Luri |
-| کوهان‌دار | kêxin | humped | Southern Luri |
+| کوهان | kox / kėxun / mol | hump | Southern Luri |
+| کوهان‌دار | kėxin | humped | Southern Luri |
 | کوهسار | kösâr | mountainous region | Southern Luri |
 | کوهنوردی | kö-rü | mountaineering | Southern Luri |
-| کوهی | kêhi | mountain; wild | Southern Luri |
+| کوهی | kėhi | mountain; wild | Southern Luri |
 | کهره | kahar | kid (young goat) | Southern Luri |
-| کهن | kêhang | ancient; old | Southern Luri |
+| کهن | kėhang | ancient; old | Southern Luri |
 | کهنسال | gap-sâl | aged; elderly | Southern Luri |
 | کهنه | nimdâr | old; worn | Southern Luri |
 | کهنه‌کار | këra | veteran; experienced | Southern Luri |
@@ -1489,13 +1489,13 @@
 | گچ | jak | gypsum; plaster; chalk | Southern Luri |
 | گچی | jaki / jak-jaki | plastered; chalky | Southern Luri |
 | گدا | gayâ / gayei-kon | beggar | Southern Luri |
-| گدار | giyâr / gêđâr | ford (river crossing) | Southern Luri |
+| گدار | giyâr / gėđâr | ford (river crossing) | Southern Luri |
 | گدایی | gayei | begging | Southern Luri |
 | گذر کردن | četësan | to pass; cross | Southern Luri |
-| گذرگاه | âsünâ / dêpok | crossing; pass | Southern Luri |
-| گراز | gêrâz | wild boar | Southern Luri |
+| گذرگاه | âsünâ / dėpok | crossing; pass | Southern Luri |
+| گراز | gėrâz | wild boar | Southern Luri |
 | گر | garü | mangy | Southern Luri |
-| گربه | gêlü | cat | Southern Luri |
+| گربه | gėlü | cat | Southern Luri |
 | گرد | nak | round; powder | Southern Luri |
 | گرداب | ǧarn-ow | whirlpool | Southern Luri |
 | گرداندن | gardanâyan | to turn; rotate | Southern Luri |
@@ -1508,13 +1508,13 @@
 | گرسنگی | gosnei | hunger | Southern Luri |
 | گرسنه | gosna | hungry | Southern Luri |
 | گرفتار برف | barfi | snowbound | Southern Luri |
-| گرفتن | gêrötan | to take; catch; hold | Southern Luri |
+| گرفتن | gėrötan | to take; catch; hold | Southern Luri |
 | گرگ | gorg | wolf | Southern Luri |
 | گرم | garm | warm; hot | Southern Luri |
 | گرمسیر | garmasir | warm/tropical region | Southern Luri |
 | گروه | gal / beila / gorüf / tavâl | group; herd; band | Southern Luri |
 | گریاندن | gerivanâyan | to make cry | Southern Luri |
-| گریختن | fekësan / gêrötan | to flee; escape | Southern Luri |
+| گریختن | fekësan / gėrötan | to flee; escape | Southern Luri |
 | گریز و تعقیب | fek-o-gor | flight and pursuit | Southern Luri |
 | گریزنده | bedära | fugitive; skittish | Southern Luri |
 | گریستن | gerivësan | to weep; cry | Southern Luri |
@@ -1523,20 +1523,20 @@
 | گزیدن | gaštan | to bite; sting | Southern Luri |
 | گشاده‌دست | del-vâz | generous; open-handed | Southern Luri |
 | | gaštan | to search | Southern Luri |
-| گشودن | gêšiyan | to open | Southern Luri |
-| گشوده شدن | gêšësan | to open | Southern Luri |
+| گشودن | gėšiyan | to open | Southern Luri |
+| گشوده شدن | gėšësan | to open | Southern Luri |
 | گفتن | götan | to say; tell | Southern Luri |
-| گل آتش | angešt / xêrong | ember; spark | Southern Luri |
-| گل‌آلود | šol / šêli | muddy | Southern Luri |
+| گل آتش | angešt / xėrong | ember; spark | Southern Luri |
+| گل‌آلود | šol / šėli | muddy | Southern Luri |
 | گل ختمی | gol-gâxirü | hollyhock; marshmallow flower | Southern Luri |
 | گل مژه | gi-bânü | stye | Southern Luri |
-| گلابی | gêlowyi / hermü | pear | Southern Luri |
+| گلابی | gėlowyi / hermü | pear | Southern Luri |
 | گلابی کوهی | anjek | wild pear | Southern Luri |
 | گلاویز | dâlenjer | grappling; locked in fight | Southern Luri |
-| گلدار | gol-gêli | floral; flowered | Southern Luri |
+| گلدار | gol-gėli | floral; flowered | Southern Luri |
 | گلوله | čom | ball; bullet; pellet | Southern Luri |
-| گلوله | gêra | ball; bullet; pellet | Southern Luri |
-| گلوله‌گلوله | gêra-gêra | in balls/lumps | Southern Luri |
+| گلوله | gėra | ball; bullet; pellet | Southern Luri |
+| گلوله‌گلوله | gėra-gėra | in balls/lumps | Southern Luri |
 | گلوله نخ | gorüf | ball of yarn/thread | Southern Luri |
 | گله | gala / hayun | flock; herd | Southern Luri |
 | گله‌دار | ču-dâr | herdsman; shepherd | Southern Luri |
@@ -1551,7 +1551,7 @@
 | گودال | kandâl / kandâli | pit; hollow | Southern Luri |
 | گورکن | gür-âkan / čâlčâlak | gravedigger | Southern Luri |
 | گوزک پا | mez-mezak | ankle | Southern Luri |
-| گوژپشت | kêxin | hunchback | Southern Luri |
+| گوژپشت | kėxin | hunchback | Southern Luri |
 | گوساله | guwar / pârenda | calf | Southern Luri |
 | گوسفند | güsend | sheep | Southern Luri |
 | گوشت | güšt | meat | Southern Luri |
@@ -1559,7 +1559,7 @@
 | گوشواره | güšavâr | earring | Southern Luri |
 | گوشه | güša / bâl / xong | corner; edge | Southern Luri |
 | گون | gina | milkvetch | Southern Luri |
-| گونه | gêlop | cheek; variety | Southern Luri |
+| گونه | gėlop | cheek; variety | Southern Luri |
 | گوه | xara | wedge; chock | Southern Luri |
 | گوی | gü | sphere; ball | Southern Luri |
 | گویی | tamâ | as if; seemingly | Southern Luri |
@@ -1569,21 +1569,21 @@
 | گیر و دار | ger-kaš | turmoil; fix | Southern Luri |
 | گیراندن | gernâyan | to ignite; catch | Southern Luri |
 | گیره | kam | clip; clasp | Southern Luri |
-| گیس‌بریده | pal-bêřiya | short-haired; cropped | Southern Luri |
+| گیس‌بریده | pal-bėřiya | short-haired; cropped | Southern Luri |
 | گیسو | pal | braid; locks of hair | Southern Luri |
 | لاابالی | bi-pâ | reckless; carefree | Southern Luri |
 | لاشه | lâš | carcass | Southern Luri |
 | لاغر | lař / lařü / kuwâr | thin; lean | Southern Luri |
 | لاف‌‌زن | gap-gapü | boaster; braggart | Southern Luri |
 | لاک‌پشت | kâsa-pošt | turtle; tortoise | Southern Luri |
-| لامپ | gêlüp | light bulb; lamp | Southern Luri |
-| لانه مرغ | kêlä-morǧi | chicken coop | Southern Luri |
+| لامپ | gėlüp | light bulb; lamp | Southern Luri |
+| لانه مرغ | kėlä-morǧi | chicken coop | Southern Luri |
 | لانه مورچه | čâl-muri | anthill | Southern Luri |
 | لب | low / lonj | lip; edge | Southern Luri |
 | لب‌شکری | low-šakari | harelipped; cleft lip | Southern Luri |
 | لب و لوچه | čil | lips; mouth | Southern Luri |
 | لبه | kama | rim; edge | Southern Luri |
-| لپ | gêlop | cheek | Southern Luri |
+| لپ | gėlop | cheek | Southern Luri |
 | | keten | headstrong | Southern Luri |
 | لخت | lâšt | naked; bare | Southern Luri |
 | لرزاندن | larzanâyan | to shake; tremble | Southern Luri |
@@ -1639,7 +1639,7 @@
 | مدادتراش | qalam-zan | pencil sharpener | Southern Luri |
 | مدت | miyat | duration; period | Southern Luri |
 | مدور | qarâtin | round; circular | Southern Luri |
-| مدیر | mêdir | manager; director | Southern Luri |
+| مدیر | mėdir | manager; director | Southern Luri |
 | مدیون | bay-biyâykâr | indebted | Southern Luri |
 | مذکر | narina | male; masculine | Southern Luri |
 | مرتب | raqâ | tidy; orderly | Southern Luri |
@@ -1662,11 +1662,11 @@
 | مستقیم | šaq | straight; direct | Southern Luri |
 | مسجد | majet | mosque | Southern Luri |
 | مشت | mos | fist; handful | Southern Luri |
-| مشعل | jêmat | torch | Southern Luri |
+| مشعل | jėmat | torch | Southern Luri |
 | مشک | mašk / dül | waterskin; leather bag | Southern Luri |
-| مشک دوغ‌زنی | čêmater | churning skin | Southern Luri |
+| مشک دوغ‌زنی | čėmater | churning skin | Southern Luri |
 | معده | hürâqa | stomach | Southern Luri |
-| معلم | mêhalom | teacher | Southern Luri |
+| معلم | mėhalom | teacher | Southern Luri |
 | مغز | mazg | brain; marrow; kernel | Southern Luri |
 | مقاومت | vartanâb | resistance | Southern Luri |
 | مقعد | süla / süt / müt | anus | Southern Luri |
@@ -1704,7 +1704,7 @@
 | مه | menj / yar | fog; mist | Southern Luri |
 | مهرگیاه | song | mandrake | Southern Luri |
 | مهلت | möl | respite; deadline | Southern Luri |
-| میان | mên / men | middle; between | Southern Luri |
+| میان | mėn / men | middle; between | Southern Luri |
 | میانجی | manji | mediator | Southern Luri |
 | میخ | mix | nail; peg | Southern Luri |
 | میخ نعل | mix-näl | horseshoe nail | Southern Luri |
@@ -1713,7 +1713,7 @@
 | میراب | daštown | water bailiff | Southern Luri |
 | میوه | miva | fruit | Southern Luri |
 | نان بلوط | kalg | acorn bread | Southern Luri |
-| ناآرام | nâhêmâr | restless; agitated | Southern Luri |
+| ناآرام | nâhėmâr | restless; agitated | Southern Luri |
 | نابود | nâbiy / jânis | destroyed; wiped out | Southern Luri |
 | نابینا | tiya-kür | blind | Southern Luri |
 | ناپاک | napâk | impure; unclean | Southern Luri |
@@ -1725,7 +1725,7 @@
 | ناگهان | ya-dow / yahow | suddenly | Southern Luri |
 | نالان | nâlün | lamenting; groaning | Southern Luri |
 | نامزد | nümzây | fiancé/fiancée | Southern Luri |
-| نان | nün / gerda / kêtaki / moštak | bread | Southern Luri |
+| نان | nün / gerda / kėtaki / moštak | bread | Southern Luri |
 | نانخورش | qâtoq | accompaniment to bread | Southern Luri |
 | نانوا | nünbâ | baker | Southern Luri |
 | ناودان | owriz / tuf-a-nâ | gutter; spout | Southern Luri |
@@ -1741,7 +1741,7 @@
 | نشخوار | xâšterâr | cud; rumination | Southern Luri |
 | نشخوار کردن | xâst kandan | to chew cud | Southern Luri |
 | نشستن | nešäsan | to sit | Southern Luri |
-| نصف | nesb / dêkal | half | Southern Luri |
+| نصف | nesb / dėkal | half | Southern Luri |
 | نعره | nära | roar; bellow | Southern Luri |
 | نعلبکی | nalbaki / zër | saucer | Southern Luri |
 | نعنا | nänâ | mint | Southern Luri |
@@ -1774,10 +1774,10 @@
 | واژگون | dam-a-ri | upside-down; overturned | Southern Luri |
 | واژگون کردن | kop kerdan | to overturn | Southern Luri |
 | واقعاً | varâsi | really; truly | Southern Luri |
-| وجب | bêros | span (hand measurement) | Southern Luri |
+| وجب | bėros | span (hand measurement) | Southern Luri |
 | وجین کردن | šelü dâyan | to weed | Southern Luri |
 | وجین کردن | pät kerdan | to weed | Southern Luri |
-| وحی | sêrüš | revelation | Southern Luri |
+| وحی | sėrüš | revelation | Southern Luri |
 | ورزگاو | varzâ | draft ox; bull | Southern Luri |
 | وصله | parü | patch | Southern Luri |
 | وضو | däs-nemâz | ablution (wudu) | Southern Luri |
@@ -1785,11 +1785,11 @@
 | ولایت | velât | province; homeland | Southern Luri |
 | ولرم | malil | lukewarm | Southern Luri |
 | ولگرد | velow / velow-gardü | vagrant; loafer | Southern Luri |
-| ویار داشتن | kêlu-kêlu kerdan | to have pregnancy cravings | Southern Luri |
+| ویار داشتن | kėlu-kėlu kerdan | to have pregnancy cravings | Southern Luri |
 | ویران | čül | ruined; devastated | Southern Luri |
 | ویرانه | kalgä | ruins | Southern Luri |
-| هاله ماه | jêxun | moon halo | Southern Luri |
-| خرمن | jêxun | stack | Southern Luri |
+| هاله ماه | jėxun | moon halo | Southern Luri |
+| خرمن | jėxun | stack | Southern Luri |
 | هجده | hažda | eighteen | Southern Luri |
 | هجوم بردن | čelikanâyan | to storm; charge | Southern Luri |
 | هجوم بردن | čolanâyan | to storm; charge | Southern Luri |
@@ -1805,7 +1805,7 @@
 | همزبان | homzöwn | speaking the same language | Southern Luri |
 | همسایه | homsâ | neighbor | Southern Luri |
 | همسن | homdâ | same age | Southern Luri |
-| هموار | hêmâr / lör | level; flat; smooth | Southern Luri |
+| هموار | hėmâr / lör | level; flat; smooth | Southern Luri |
 | همه | hama | all; everyone | Southern Luri |
 | همیشه | hamiša | always | Southern Luri |
 | هندوانه | xiyâr-sard | watermelon | Southern Luri |
@@ -1835,7 +1835,7 @@
 | یکه خوردن | vaka xardan / vardakësan | to be startled | Southern Luri |
 | یکی‌یکی | dün-a-dün | one by one | Southern Luri |
 | یواش | yavâš / havâš | slowly; quietly | Southern Luri |
-| یوزپلنگ | gêlü-köyi | cheetah | Southern Luri |
+| یوزپلنگ | gėlü-köyi | cheetah | Southern Luri |
 | سیلی | telangüš | slap | Southern Luri |
 | علف خشک | pivâr | hay; dry grass | Southern Luri |
 | ییلاق | sarhay | summer retreat | Southern Luri |
